@@ -11,12 +11,6 @@
 ### Example 1
 
 ```
-#Fo#. _See_ Foo.
-```
-
-### Example 2
-
-```
 #Abandoune#, _v._ to abandon, resign, X 50. [OFr. _abandouner_.]
 ```
 
@@ -44,5 +38,22 @@ Notice this consists of:
     <lang>OFr</lang>
     <mentioned>abandouner</mentioned>
   </etym>
+</entry>
+```
+
+### Example 2
+
+```
+#Fo#. _See_ Foo.
+```
+
+#### TEI
+
+```xml
+<entry>
+  <form>
+    <orth>Fo</orth>
+  </form>
+  <xr>See <ref>Foo</ref></xr>
 </entry>
 ```
