@@ -10,17 +10,14 @@
 
 ### Example 1
 
-#### Text
+```
+#Fo#. _See_ Foo.
+```
+
+### Example 2
 
 ```
 #Abandoune#, _v._ to abandon, resign, X 50. [OFr. _abandouner_.]
-```
-
-#### HTML
-
-```html
-<p class="indh"><b>Abandoune</b>, <i>v.</i> to abandon, resign,
-<span class="smcap">X</span> 50. [OFr. <i>abandouner</i>.]</p>
 ```
 
 Notice this consists of:
