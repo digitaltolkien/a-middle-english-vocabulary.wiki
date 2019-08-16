@@ -57,3 +57,13 @@ Notice this consists of:
   <xr>See <ref>Foo</ref></xr>
 </entry>
 ```
+
+### Example 3
+
+```
+#Bryght(e)#, #Briȝt#, #Bryȝt#, #Briht# (XII), #Bryht# (XV), &c.,
+_adj._ and _adv._ bright, II 152, 269, 455, IV _a_ 72, _b_ 6, V 158, XII
+_b_ 130, XV _b_ 26, XVII 9, &c. [OE. _berht_, _byrht_.]
+```
+
+#### TEI
