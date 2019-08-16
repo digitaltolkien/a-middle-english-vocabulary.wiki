@@ -67,3 +67,31 @@ _b_ 130, XV _b_ 26, XVII 9, &c. [OE. _berht_, _byrht_.]
 ```
 
 #### TEI
+
+```xml
+<entry>
+  <form>
+    <!-- still to break out -->
+    Bryght(e)
+    Briȝt
+    Bryȝt
+    Briht (XII)
+    Bryht (XV)
+    &c.
+  </form>
+  <gramGrp>
+    <pos>adj</pos>
+    <pos>adv</pos>
+  </gramGrp>
+  <def>bright</def>
+  <bibl>
+    <!-- still to break out -->
+    II 152, 269, 455, IV a 72, b 6, V 158, XII b 130, XV b 26, XVII 9, &c.
+  </bibl>
+  <etym>
+    <lang>OE</lang>
+    <mentioned>berht</mentioned>
+    <mentioned>byrht</mentioned>
+  </etym>
+</entry>
+```
