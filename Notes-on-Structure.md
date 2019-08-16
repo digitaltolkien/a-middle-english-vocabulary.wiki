@@ -71,13 +71,12 @@ _b_ 130, XV _b_ 26, XVII 9, &c. [OE. _berht_, _byrht_.]
 ```xml
 <entry>
   <form>
-    <!-- still to break out -->
-    Bryght(e)
-    Briȝt
-    Bryȝt
-    Briht (XII)
-    Bryht (XV)
-    &c.
+    <orth>Bryght(e)</orth> <!-- do anything special with (e) ? -->
+    <orth>Briȝt</orth>
+    <orth>Bryȝt</orth>
+    <orth>Briht</orth> <!-- (XII) -->
+    <orth>Bryht</orth> <!-- (XV) -->
+    <!-- &c. -->
   </form>
   <gramGrp>
     <pos>adj</pos>
