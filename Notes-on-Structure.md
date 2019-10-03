@@ -8,6 +8,8 @@
 
 ## Entry Structure
 
+See [entry_patterns.py](https://github.com/digitaltolkien/a-middle-english-vocabulary/blob/master/entry_patterns.py) (especially the top-level regexes at the end) for an in progress "grammar" of the entry structure.
+
 ### Example 1
 
 ```
