@@ -87,7 +87,7 @@ _b_ 130, XV _b_ 26, XVII 9, &c. [OE. _berht_, _byrht_.]
   <def>bright</def>
   <bibl>
     <!-- still to break out -->
-    II 152, 269, 455, IV a 72, b 6, V 158, XII b 130, XV b 26, XVII 9, &c.
+    II 152, 269, 455, IV a 72, b 6, V 158, XII b 130, XV b 26, XVII 9, &amp;c.
   </bibl>
   <etym>
     <lang>OE</lang>
